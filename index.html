@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GBC Leaderboard</title>
+  <meta name="description" content="GBC Grit Champions Leaderboard — daily scores and standings." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title-block">
+        <div>
+          <span class="eyebrow">GBC // Leaderboard</span>
+          <h1>GRIT <span class="accent">CHAMPIONS</span></h1>
+        </div>
+      </div>
+      <div class="meta">
+        DAYS COMPLETED
+        <strong id="days-completed">— / 21</strong>
+      </div>
+    </header>
+
+    <!-- Stats strip -->
+    <div class="stats" id="stats"></div>
+
+    <!-- Podium -->
+    <div class="section-head">
+      <h2>Top 3</h2>
+      <div class="rule"></div>
+      <span class="tag">PODIUM</span>
+    </div>
+    <div class="podium" id="podium"></div>
+
+    <!-- Full rankings -->
+    <div class="section-head">
+      <h2>Full Standings</h2>
+      <div class="rule"></div>
+      <span class="tag">ALL PARTICIPANTS</span>
+    </div>
+    <div class="table-wrap" id="table">
+      <div class="row head" id="table-head">
+        <div>#</div>
+        <div>Participant</div>
+        <!-- Day columns injected by JS -->
+        <div style="text-align:right">Total</div>
+      </div>
+    </div>
+
+    <!-- Day breakdown -->
+    <div class="section-head">
+      <h2>Daily Breakdown</h2>
+      <div class="rule"></div>
+      <span class="tag">BY DAY</span>
+    </div>
+    <div class="day-grid" id="days"></div>
+
+    <footer>
+      <div>GBC LEADER BOARD · GENERATED FROM SOURCE SHEET</div>
+      <div class="legend-row">
+        <span><span class="dot gold"></span> 1ST</span>
+        <span><span class="dot silver"></span> 2ND</span>
+        <span><span class="dot bronze"></span> 3RD</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
